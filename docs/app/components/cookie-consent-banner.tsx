@@ -20,8 +20,8 @@ export function CookieConsentBanner({
     >
       <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
         <p className="text-sm text-fd-muted-foreground">
-          Optional analytics cookies help us see which docs help developers get
-          Parlot working. We only use them if you say yes.{' '}
+          We measure docs usage with privacy-preserving analytics (no cookies)
+          by default. Accept optional cookies for fuller attribution.{' '}
           <a
             href="https://parlot.ai/privacy"
             className="underline underline-offset-2"

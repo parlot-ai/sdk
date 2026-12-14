@@ -88,7 +88,9 @@ export function initDocsPostHog(): void {
     person_profiles: 'identified_only',
     capture_pageview: false,
     capture_pageleave: true,
+    // Pending visitors capture cookieless; Accept upgrades to cookies.
     cookieless_mode: 'on_reject',
+    opt_out_capturing_by_default: true,
     opt_out_capturing_persistence_type: 'cookie',
     cross_subdomain_cookie: true,
     cookieWinsOnConflict: true,
